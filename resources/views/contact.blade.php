@@ -47,7 +47,7 @@
             </button>
 
             <div class="hidden lg:flex items-center justify-around bg-merah w-[600px] h-[55px] text-white rounded-lg px-4">
-                <a href="/" class="px-3 py-1 rounded hover:bg-hitam transition">Home</a>
+                <a href="/" class="px-3 py-1 rounded hover:bg-hitam transition">beranda</a>
                 <a href="about_me" class="px-3 py-1 rounded hover:bg-hitam transition">About me</a>
                 <a href="skill" class="px-3 py-1 rounded hover:bg-hitam transition">Skills</a>
                 <a href="project" class="px-3 py-1 rounded hover:bg-hitam transition">Project</a>
