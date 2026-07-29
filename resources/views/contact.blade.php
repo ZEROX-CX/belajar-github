@@ -51,7 +51,7 @@
                 <a href="about_me" class="px-3 py-1 rounded hover:bg-hitam transition">About me</a>
                 <a href="skill" class="px-3 py-1 rounded hover:bg-hitam transition">Skills</a>
                 <a href="project" class="px-3 py-1 rounded hover:bg-hitam transition">Project</a>
-                <a href="certificate" class="px-3 py-1 rounded hover:bg-hitam transition">sertifikat</a>
+                <a href="certificate" class="px-3 py-1 rounded hover:bg-hitam transition">Certificate</a>
                 <a href="#" class="px-3 py-1 rounded bg-hitam transition">Contact</a>
             </div>
         </div>
